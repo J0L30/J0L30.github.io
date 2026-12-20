@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Lycorax Technologies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#160c0c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D47A"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="4" fill="#8B0000"/>
+  <rect x="0" y="316" width="1280" height="4" fill="#8B0000"/>
+  <g stroke="#141414" stroke-width="1">
+    <path d="M0 80 H1280 M0 160 H1280 M0 240 H1280"/>
+  </g>
+  <circle cx="1080" cy="160" r="120" fill="none" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="1080" cy="160" r="82" fill="none" stroke="#8B0000" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="64" y="148" font-family="Montserrat, Inter, Segoe UI, sans-serif" font-size="58" font-weight="800" fill="url(#gold)" letter-spacing="2">LYCORAX TECHNOLOGIES</text>
+  <text x="66" y="196" font-family="Montserrat, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#E8E8E8" letter-spacing="1">We Build with Simplicity. We Protect with Rigor.</text>
+  <text x="66" y="236" font-family="Cairo, Inter, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#D4AF37" direction="rtl">نبني ببساطة، ونحمي بصرامة.</text>
+  <text x="64" y="280" font-family="Inter, Segoe UI, sans-serif" font-size="15" fill="#8a8a8a" letter-spacing="3">WOLF · RAVEN · OPEN SOURCE · MIT / BSD</text>
+  <text x="1216" y="170" font-family="Inter, Segoe UI, sans-serif" font-size="64" text-anchor="end" fill="#D4AF37" fill-opacity="0.9">🐺🦅</text>
+</svg>
